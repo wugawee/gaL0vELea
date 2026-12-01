@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T23:20:44.366Z",
+ "generatedAt": "2026-12-01T00:14:48.200Z",
  "asOfTW": "2026-11-30",
  "coverage": {
   "twStocks": 55,
@@ -26,7 +26,7 @@
    "estBars": [
     "^TWII"
    ],
-   "reusedOfficialBars": 1659
+   "reusedOfficialBars": 1714
   }
  },
  "lists": {
