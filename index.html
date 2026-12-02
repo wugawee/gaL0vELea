@@ -129,6 +129,9 @@ const STOCKS=[
   {sym:"5314.TWO",name:"世紀民生",mkt:"TW",cur:"TWD",tag:"保健"},
   {sym:"009826.TW",name:"貝萊德世界股票",mkt:"TW",cur:"TWD",tag:"全球股"},
   {sym:"00696B.TWO",name:"富邦美債20年",mkt:"TW",cur:"TWD",tag:"美債"},
+  {sym:"00679B.TWO",name:"元大美債20年",mkt:"TW",cur:"TWD",tag:"美債"},
+  {sym:"00406A.TW",name:"主動中信台灣收益",mkt:"TW",cur:"TWD",tag:"主動式"},
+  {sym:"8996.TW",name:"高力",mkt:"TW",cur:"TWD",tag:"散熱"},
   {sym:"^SOX",name:"費城半導體指數",mkt:"US",cur:"USD"},
   {sym:"^IXIC",name:"那斯達克指數",mkt:"US",cur:"USD"},
   {sym:"^GSPC",name:"標普500指數",mkt:"US",cur:"USD"},
@@ -714,8 +717,8 @@ function sumRow(s){
 }
 function renderSummary(){
   const tw=STOCKS.filter(s=>s.mkt==='TW'),us=STOCKS.filter(s=>s.mkt==='US');
-  const CAT_ETF=new Set(['0050.TW','009816.TW','00403A.TW','00981A.TW','00998A.TWO','0056.TW','00984A.TW','00878.TW','009826.TW','00696B.TWO','VOO','QQQ','GLD','IAU']);
-  const CAT_AI=new Set(['2330.TW','2303.TW','2454.TW','3017.TW','3324.TWO','2421.TW','3105.TWO','3711.TW','3680.TWO','2408.TW','2344.TW','2337.TW','6770.TW','2409.TW','3037.TW','2455.TW','3081.TWO','6116.TW','3481.TW','6902.TW','3443.TW','7769.TW','3665.TW','6239.TW','2308.TW','8227.TWO','3653.TW','3231.TW','6274.TWO','2383.TW','6213.TW','6214.TW','3029.TW','3450.TW','6442.TW','2368.TW','1815.TWO','TSM','NVDA','INTC','SKHY','ASX','GOOGL','MRVL','CBRS','MU','CRWV','SNPS','CDNS','AXTI','AAOI','LITE','SIVE.ST','META','ANT']);
+  const CAT_ETF=new Set(['0050.TW','009816.TW','00403A.TW','00981A.TW','00998A.TWO','0056.TW','00984A.TW','00878.TW','009826.TW','00696B.TWO','00679B.TWO','00406A.TW','VOO','QQQ','GLD','IAU']);
+  const CAT_AI=new Set(['2330.TW','2303.TW','2454.TW','3017.TW','3324.TWO','2421.TW','3105.TWO','3711.TW','3680.TWO','2408.TW','2344.TW','2337.TW','6770.TW','2409.TW','3037.TW','2455.TW','3081.TWO','6116.TW','3481.TW','6902.TW','3443.TW','7769.TW','3665.TW','6239.TW','2308.TW','8227.TWO','3653.TW','3231.TW','6274.TWO','2383.TW','6213.TW','6214.TW','3029.TW','3450.TW','6442.TW','2368.TW','1815.TWO','8996.TW','TSM','NVDA','INTC','SKHY','ASX','GOOGL','MRVL','CBRS','MU','CRWV','SNPS','CDNS','AXTI','AAOI','LITE','SIVE.ST','META','ANT']);
   const catBlock=(arr,label)=>arr.length?`<tr><td colspan="13" style="background:#1a1f26;color:#e3b341;font-weight:700;text-align:left;font-size:12px;padding:6px 16px">${label}</td></tr>`+sortTag(arr).map(sumRow).join(''):'';
   const grp=list=>({idx:list.filter(s=>s.sym.startsWith('^')),etf:list.filter(s=>CAT_ETF.has(s.sym)),ai:list.filter(s=>CAT_AI.has(s.sym)),min:list.filter(s=>!s.sym.startsWith('^')&&!CAT_ETF.has(s.sym)&&!CAT_AI.has(s.sym))});
   const twG=grp(tw),usG=grp(us);
