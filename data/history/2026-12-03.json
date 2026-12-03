@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T12:31:41.632Z",
+ "generatedAt": "2026-12-03T13:42:26.458Z",
  "asOfTW": "2026-12-03",
  "coverage": {
   "twStocks": 59,
@@ -24,7 +24,7 @@
    "fmPE": [],
    "fmBars": [],
    "estBars": [],
-   "reusedOfficialBars": 1833
+   "reusedOfficialBars": 1894
   }
  },
  "lists": {
@@ -4563,7 +4563,24 @@
     "date": "2026-12-03",
     "src": "twse",
     "eps": 3.06,
-    "bvps": 45.65
+    "bvps": 45.65,
+    "hist": {
+     "from": "2021-12-06",
+     "to": "2026-12-03",
+     "n": 1211,
+     "lossPct": 0,
+     "p10": 12.96,
+     "p50": 24.52,
+     "p90": 35.59,
+     "min": 8.88,
+     "max": 41.27,
+     "pbr": {
+      "p10": 0.73,
+      "p50": 0.9,
+      "p90": 1.19
+     },
+     "asOf": "2026-12-03"
+    }
    },
    "group": {
     "total": 7,
@@ -6669,22 +6686,22 @@
    "status": "ok",
    "asOf": "2026-12-03",
    "barSrc": "yahoo",
-   "close": 11.41,
-   "chgPct": -4.6,
-   "vol": 3265,
-   "volRatio": 0.35,
+   "close": 11.5,
+   "chgPct": -3.85,
+   "vol": 3653,
+   "volRatio": 0.39,
    "volReliable": true,
-   "ret20Pct": -24.44,
-   "distHi60Pct": -68.6,
+   "ret20Pct": -23.84,
+   "distHi60Pct": -68.35,
    "hi20": 17.4,
    "hi60": 36.34,
-   "ma5": 12.33,
+   "ma5": 12.35,
    "ma20": 13.6,
-   "ma60": 22.73,
+   "ma60": 22.74,
    "aboveMa20": false,
    "dailyVolPct": 6.85,
    "stopTierPct": 15,
-   "low": 11.37,
+   "low": 11.31,
    "lo60": 10.84,
    "eq60": 23.59,
    "zone": "折價",
@@ -6703,15 +6720,15 @@
     "breakout": false,
     "volSpike": false,
     "reclaimMa20": false,
-    "sweepLow5": false,
+    "sweepLow5": true,
     "sweepHigh5": false,
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 11.18,
-    "limitHigh": 11.52,
-    "gapSkipAbove": 11.75,
-    "invalidBelow": 11.37
+    "limitLow": 11.27,
+    "limitHigh": 11.62,
+    "gapSkipAbove": 11.85,
+    "invalidBelow": 11.31
    },
    "group": {
     "total": 9,
