@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T03:14:24.865Z",
+ "generatedAt": "2026-12-12T04:25:33.472Z",
  "asOfTW": "2026-12-11",
  "coverage": {
   "twStocks": 59,
@@ -24,7 +24,7 @@
    "fmPE": [],
    "fmBars": [],
    "estBars": [],
-   "reusedOfficialBars": 2189
+   "reusedOfficialBars": 2248
   }
  },
  "lists": {
@@ -5136,7 +5136,7 @@
    "status": "ok",
    "index": true,
    "asOf": "2026-12-11",
-   "close": 48993.88,
+   "close": 48993.9,
    "chgPct": -0.31
   },
   {
