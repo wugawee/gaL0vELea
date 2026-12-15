@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-15T07:37:27.138Z",
+ "generatedAt": "2026-12-15T08:52:28.395Z",
  "asOfTW": "2026-12-15",
  "coverage": {
   "twStocks": 63,
   "twOk": 63,
   "twOnAsOf": 63,
-  "withTodayInst": 15,
+  "withTodayInst": 63,
   "sources": {
    "twseDays": [
     "2026-12-15",
@@ -17,7 +17,7 @@
     "2026-12-14",
     "2026-12-11"
    ],
-   "twseInst": false,
+   "twseInst": true,
    "tpexInst": false,
    "twsePE": false,
    "tpexPE": false,
@@ -76,7 +76,7 @@
    ],
    "fmBars": [],
    "estBars": [],
-   "reusedOfficialBars": 2248
+   "reusedOfficialBars": 2378
   }
  },
  "lists": {
@@ -309,10 +309,14 @@
    "eq60": 100.05,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -264379,
-    "t10": 21593
+    "date": "2026-12-15",
+    "f": -40506,
+    "t": -110,
+    "f10": -304884,
+    "t10": 21483,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -19.22
    },
    "signals": {
     "S1": false,
@@ -367,10 +371,14 @@
    "eq60": 14.76,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -13595,
-    "t10": 0
+    "date": "2026-12-15",
+    "f": -3438,
+    "t": 0,
+    "f10": -17032,
+    "t10": 0,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -2.3
    },
    "signals": {
     "S1": false,
@@ -425,10 +433,14 @@
    "eq60": 9.17,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -118474,
-    "t10": 0
+    "date": "2026-12-15",
+    "f": 3568,
+    "t": 0,
+    "f10": -114906,
+    "t10": 0,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 4.27
    },
    "signals": {
     "S1": false,
@@ -483,10 +495,14 @@
    "eq60": 25.52,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -86211,
-    "t10": -2324
+    "date": "2026-12-15",
+    "f": 14635,
+    "t": 0,
+    "f10": -71576,
+    "t10": -2324,
+    "tStreak": 0,
+    "fStreak": 1,
+    "fPct": 6.8
    },
    "signals": {
     "S1": false,
@@ -603,10 +619,14 @@
    "eq60": 51.43,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -17777,
-    "t10": -5922
+    "date": "2026-12-15",
+    "f": 153,
+    "t": 2635,
+    "f10": -17624,
+    "t10": -3287,
+    "tStreak": 2,
+    "fStreak": 1,
+    "fPct": 0.22
    },
    "signals": {
     "S1": false,
@@ -661,10 +681,14 @@
    "eq60": 13.44,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -2716,
-    "t10": 0
+    "date": "2026-12-15",
+    "f": 229,
+    "t": 0,
+    "f10": -2487,
+    "t10": 0,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 7.96
    },
    "signals": {
     "S1": false,
@@ -719,10 +743,14 @@
    "eq60": 31.27,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -380,
-    "t10": 0
+    "date": "2026-12-15",
+    "f": 607,
+    "t": 0,
+    "f10": 227,
+    "t10": 0,
+    "tStreak": 0,
+    "fStreak": 1,
+    "fPct": 0.6
    },
    "signals": {
     "S1": false,
@@ -777,10 +805,14 @@
    "eq60": 2280,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -30314,
-    "t10": -4760
+    "date": "2026-12-15",
+    "f": -9502,
+    "t": -1144,
+    "f10": -39816,
+    "t10": -5904,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -27.07
    },
    "signals": {
     "S1": false,
@@ -861,10 +893,14 @@
    "eq60": 123.8,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -10041,
-    "t10": 4819
+    "date": "2026-12-15",
+    "f": -4242,
+    "t": -3538,
+    "f10": -14283,
+    "t10": 1281,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -6.39
    },
    "signals": {
     "S1": false,
@@ -945,10 +981,14 @@
    "eq60": 4297.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -2869,
-    "t10": -2053
+    "date": "2026-12-15",
+    "f": -5,
+    "t": -705,
+    "f10": -2874,
+    "t10": -2758,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -0.08
    },
    "signals": {
     "S1": false,
@@ -1029,10 +1069,14 @@
    "eq60": 2852.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 725,
-    "t10": -80
+    "date": "2026-12-15",
+    "f": 467,
+    "t": -556,
+    "f10": 1192,
+    "t10": -636,
+    "tStreak": 0,
+    "fStreak": 3,
+    "fPct": 15.16
    },
    "signals": {
     "S1": false,
@@ -1201,10 +1245,14 @@
    "eq60": 142.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -577,
-    "t10": -36
+    "date": "2026-12-15",
+    "f": -143,
+    "t": -10,
+    "f10": -720,
+    "t10": -46,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -18.09
    },
    "signals": {
     "S1": false,
@@ -1373,10 +1421,14 @@
    "eq60": 53.95,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -187,
-    "t10": -3
+    "date": "2026-12-15",
+    "f": -12,
+    "t": -1,
+    "f10": -199,
+    "t10": -4,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -2.83
    },
    "signals": {
     "S1": false,
@@ -1457,10 +1509,14 @@
    "eq60": 608,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -4766,
-    "t10": 1590
+    "date": "2026-12-15",
+    "f": -1648,
+    "t": -273,
+    "f10": -6414,
+    "t10": 1317,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -10.73
    },
    "signals": {
     "S1": false,
@@ -1524,7 +1580,7 @@
    "close": 346.5,
    "chgPct": -5.97,
    "vol": 897,
-   "volRatio": 1.12,
+   "volRatio": 1.11,
    "volReliable": true,
    "ret20Pct": -2.67,
    "distHi60Pct": -41.67,
@@ -1629,10 +1685,14 @@
    "eq60": 396.25,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -4420,
-    "t10": -6532
+    "date": "2026-12-15",
+    "f": 1174,
+    "t": -254,
+    "f10": -3246,
+    "t10": -6787,
+    "tStreak": 0,
+    "fStreak": 1,
+    "fPct": 4.08
    },
    "signals": {
     "S1": false,
@@ -1713,10 +1773,14 @@
    "eq60": 136.1,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -28771,
-    "t10": -402
+    "date": "2026-12-15",
+    "f": 148,
+    "t": -2,
+    "f10": -28623,
+    "t10": -404,
+    "tStreak": 0,
+    "fStreak": 1,
+    "fPct": 0.32
    },
    "signals": {
     "S1": false,
@@ -1797,10 +1861,14 @@
    "eq60": 90,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -12328,
-    "t10": -240
+    "date": "2026-12-15",
+    "f": -4932,
+    "t": 0,
+    "f10": -17259,
+    "t10": -240,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -13.74
    },
    "signals": {
     "S1": false,
@@ -1881,10 +1949,14 @@
    "eq60": 60.9,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -18769,
-    "t10": -3787
+    "date": "2026-12-15",
+    "f": -1402,
+    "t": -656,
+    "f10": -20172,
+    "t10": -4443,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -3.09
    },
    "signals": {
     "S1": false,
@@ -1965,10 +2037,14 @@
    "eq60": 31.92,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -4803,
-    "t10": -1515
+    "date": "2026-12-15",
+    "f": -1741,
+    "t": -455,
+    "f10": -6543,
+    "t10": -1970,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -1.53
    },
    "signals": {
     "S1": false,
@@ -2049,10 +2125,14 @@
    "eq60": 952.25,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 6808,
-    "t10": -9551
+    "date": "2026-12-15",
+    "f": 1955,
+    "t": -1287,
+    "f10": 8762,
+    "t10": -10838,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 7.2
    },
    "signals": {
     "S1": false,
@@ -2133,10 +2213,14 @@
    "eq60": 425.75,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -4501,
-    "t10": 4245
+    "date": "2026-12-15",
+    "f": 298,
+    "t": -127,
+    "f10": -4203,
+    "t10": 4118,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 7.85
    },
    "signals": {
     "S1": false,
@@ -2305,10 +2389,14 @@
    "eq60": 13.71,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -4789,
-    "t10": 0
+    "date": "2026-12-15",
+    "f": -429,
+    "t": 0,
+    "f10": -5218,
+    "t10": 0,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -3.43
    },
    "signals": {
     "S1": false,
@@ -2389,10 +2477,14 @@
    "eq60": 42.38,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -5082,
-    "t10": -516
+    "date": "2026-12-15",
+    "f": 1810,
+    "t": -120,
+    "f10": -3272,
+    "t10": -636,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 2.59
    },
    "signals": {
     "S1": false,
@@ -2473,10 +2565,14 @@
    "eq60": 132.75,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 41,
-    "t10": 0
+    "date": "2026-12-15",
+    "f": 11,
+    "t": 0,
+    "f10": 52,
+    "t10": 0,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 3.44
    },
    "signals": {
     "S1": false,
@@ -2557,10 +2653,14 @@
    "eq60": 6802.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -22,
-    "t10": 1390
+    "date": "2026-12-15",
+    "f": 195,
+    "t": 3,
+    "f10": 173,
+    "t10": 1393,
+    "tStreak": 2,
+    "fStreak": 3,
+    "fPct": 7.63
    },
    "signals": {
     "S1": false,
@@ -2641,10 +2741,14 @@
    "eq60": 4540,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -455,
-    "t10": 50
+    "date": "2026-12-15",
+    "f": 282,
+    "t": -107,
+    "f10": -173,
+    "t10": -58,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 20.42
    },
    "signals": {
     "S1": false,
@@ -2725,10 +2829,14 @@
    "eq60": 1947.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 2878,
-    "t10": -2869
+    "date": "2026-12-15",
+    "f": 890,
+    "t": -272,
+    "f10": 3768,
+    "t10": -3141,
+    "tStreak": 0,
+    "fStreak": 6,
+    "fPct": 31.89
    },
    "signals": {
     "S1": false,
@@ -2809,10 +2917,14 @@
    "eq60": 245,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 7453,
-    "t10": -2210
+    "date": "2026-12-15",
+    "f": -365,
+    "t": 0,
+    "f10": 7088,
+    "t10": -2210,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -9.63
    },
    "signals": {
     "S1": false,
@@ -2893,10 +3005,14 @@
    "eq60": 1489.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 614,
-    "t10": -6240
+    "date": "2026-12-15",
+    "f": 1329,
+    "t": -1599,
+    "f10": 1943,
+    "t10": -7839,
+    "tStreak": 0,
+    "fStreak": 1,
+    "fPct": 8.87
    },
    "signals": {
     "S1": false,
@@ -3065,10 +3181,14 @@
    "eq60": 5387.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -930,
-    "t10": 1352
+    "date": "2026-12-15",
+    "f": -418,
+    "t": 95,
+    "f10": -1348,
+    "t10": 1448,
+    "tStreak": 4,
+    "fStreak": 0,
+    "fPct": -27.52
    },
    "signals": {
     "S1": false,
@@ -3149,10 +3269,14 @@
    "eq60": 169.75,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 8275,
-    "t10": -1889
+    "date": "2026-12-15",
+    "f": 6533,
+    "t": -7794,
+    "f10": 14808,
+    "t10": -9683,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 27.04
    },
    "signals": {
     "S1": false,
@@ -3321,10 +3445,14 @@
    "eq60": 4442.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -1896,
-    "t10": 2490
+    "date": "2026-12-15",
+    "f": 41,
+    "t": -102,
+    "f10": -1856,
+    "t10": 2388,
+    "tStreak": 0,
+    "fStreak": 3,
+    "fPct": 1.39
    },
    "signals": {
     "S1": false,
@@ -3405,10 +3533,14 @@
    "eq60": 603.25,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 4866,
-    "t10": 2111
+    "date": "2026-12-15",
+    "f": 986,
+    "t": -147,
+    "f10": 5852,
+    "t10": 1964,
+    "tStreak": 0,
+    "fStreak": 3,
+    "fPct": 28.99
    },
    "signals": {
     "S1": false,
@@ -3489,10 +3621,14 @@
    "eq60": 182,
    "zone": "溢價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 677,
-    "t10": 119
+    "date": "2026-12-15",
+    "f": -100,
+    "t": -10,
+    "f10": 577,
+    "t10": 109,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -12.45
    },
    "signals": {
     "S1": false,
@@ -3573,10 +3709,14 @@
    "eq60": 130.5,
    "zone": "溢價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 1081,
-    "t10": 248
+    "date": "2026-12-15",
+    "f": 404,
+    "t": 163,
+    "f10": 1485,
+    "t10": 411,
+    "tStreak": 1,
+    "fStreak": 1,
+    "fPct": 4.11
    },
    "signals": {
     "S1": false,
@@ -3657,10 +3797,14 @@
    "eq60": 402,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 195,
-    "t10": -1322
+    "date": "2026-12-15",
+    "f": 354,
+    "t": -21,
+    "f10": 550,
+    "t10": -1343,
+    "tStreak": 0,
+    "fStreak": 2,
+    "fPct": 12.23
    },
    "signals": {
     "S1": false,
@@ -3741,10 +3885,14 @@
    "eq60": 5430,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 514,
-    "t10": -22
+    "date": "2026-12-15",
+    "f": 77,
+    "t": -32,
+    "f10": 591,
+    "t10": -54,
+    "tStreak": 0,
+    "fStreak": 4,
+    "fPct": 6.99
    },
    "signals": {
     "S1": false,
@@ -3825,10 +3973,14 @@
    "eq60": 1297,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -38,
-    "t10": -444
+    "date": "2026-12-15",
+    "f": 210,
+    "t": -64,
+    "f10": 172,
+    "t10": -508,
+    "tStreak": 0,
+    "fStreak": 6,
+    "fPct": 14.75
    },
    "signals": {
     "S1": false,
@@ -3909,10 +4061,14 @@
    "eq60": 104.1,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 33678,
-    "t10": -60232
+    "date": "2026-12-15",
+    "f": -5425,
+    "t": 106,
+    "f10": 28253,
+    "t10": -60126,
+    "tStreak": 3,
+    "fStreak": 0,
+    "fPct": -23.17
    },
    "signals": {
     "S1": false,
@@ -4081,10 +4237,14 @@
    "eq60": 252.25,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 15040,
-    "t10": -7930
+    "date": "2026-12-15",
+    "f": -4800,
+    "t": 3764,
+    "f10": 10240,
+    "t10": -4166,
+    "tStreak": 9,
+    "fStreak": 0,
+    "fPct": -42.07
    },
    "signals": {
     "S1": false,
@@ -4165,10 +4325,14 @@
    "eq60": 127.25,
    "zone": "溢價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 22228,
-    "t10": 1562
+    "date": "2026-12-15",
+    "f": 363,
+    "t": 950,
+    "f10": 22592,
+    "t10": 2512,
+    "tStreak": 2,
+    "fStreak": 1,
+    "fPct": 4.33
    },
    "signals": {
     "S1": false,
@@ -4249,10 +4413,14 @@
    "eq60": 953,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 17248,
-    "t10": -22498
+    "date": "2026-12-15",
+    "f": 3078,
+    "t": -3625,
+    "f10": 20325,
+    "t10": -26123,
+    "tStreak": 0,
+    "fStreak": 10,
+    "fPct": 20.33
    },
    "signals": {
     "S1": false,
@@ -4421,10 +4589,14 @@
    "eq60": 59.08,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -5445,
-    "t10": 1109
+    "date": "2026-12-15",
+    "f": 307,
+    "t": -7,
+    "f10": -5138,
+    "t10": 1102,
+    "tStreak": 0,
+    "fStreak": 3,
+    "fPct": 0.85
    },
    "signals": {
     "S1": false,
@@ -4505,10 +4677,14 @@
    "eq60": 499.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 1249,
-    "t10": 2038
+    "date": "2026-12-15",
+    "f": -238,
+    "t": 229,
+    "f10": 1011,
+    "t10": 2267,
+    "tStreak": 3,
+    "fStreak": 0,
+    "fPct": -7.74
    },
    "signals": {
     "S1": false,
@@ -4537,7 +4713,24 @@
     "date": "2026-12-14",
     "src": "finmind",
     "eps": null,
-    "bvps": null
+    "bvps": null,
+    "hist": {
+     "from": "2021-12-16",
+     "to": "2026-12-14",
+     "n": 1210,
+     "lossPct": 0,
+     "p10": 8.89,
+     "p50": 14.16,
+     "p90": 20.59,
+     "min": 7.32,
+     "max": 27.84,
+     "pbr": {
+      "p10": 1.32,
+      "p50": 2.28,
+      "p90": 4.21
+     },
+     "asOf": "2026-12-15"
+    }
    },
    "group": {
     "total": 8,
@@ -4572,10 +4765,14 @@
    "eq60": 1672.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -5542,
-    "t10": 7137
+    "date": "2026-12-15",
+    "f": -484,
+    "t": -33,
+    "f10": -6027,
+    "t10": 7104,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -11.98
    },
    "signals": {
     "S1": false,
@@ -4604,7 +4801,24 @@
     "date": "2026-12-14",
     "src": "finmind",
     "eps": null,
-    "bvps": null
+    "bvps": null,
+    "hist": {
+     "from": "2021-12-16",
+     "to": "2026-12-14",
+     "n": 1210,
+     "lossPct": 0,
+     "p10": 21.16,
+     "p50": 29.78,
+     "p90": 40.55,
+     "min": 16.84,
+     "max": 54.32,
+     "pbr": {
+      "p10": 7.95,
+      "p50": 10.78,
+      "p90": 16.27
+     },
+     "asOf": "2026-12-15"
+    }
    },
    "group": {
     "total": 1,
@@ -4675,7 +4889,24 @@
     "date": "2026-12-14",
     "src": "finmind",
     "eps": null,
-    "bvps": null
+    "bvps": null,
+    "hist": {
+     "from": "2021-12-16",
+     "to": "2026-12-14",
+     "n": 1210,
+     "lossPct": 0,
+     "p10": 12.3,
+     "p50": 14.26,
+     "p90": 17.22,
+     "min": 11.01,
+     "max": 41.8,
+     "pbr": {
+      "p10": 2.33,
+      "p50": 2.71,
+      "p90": 3.38
+     },
+     "asOf": "2026-12-15"
+    }
    },
    "group": {
     "total": 2,
@@ -4693,7 +4924,7 @@
    "close": 131,
    "chgPct": -5.07,
    "vol": 3599,
-   "volRatio": 5.28,
+   "volRatio": 5.26,
    "volReliable": true,
    "ret20Pct": 21.86,
    "distHi60Pct": -11.78,
@@ -4746,7 +4977,24 @@
     "date": "2026-12-14",
     "src": "finmind",
     "eps": null,
-    "bvps": null
+    "bvps": null,
+    "hist": {
+     "from": "2024-10-23",
+     "to": "2026-12-14",
+     "n": 521,
+     "lossPct": 0,
+     "p10": 14.08,
+     "p50": 19,
+     "p90": 22.39,
+     "min": 13.12,
+     "max": 31.12,
+     "pbr": {
+      "p10": 2.07,
+      "p50": 2.64,
+      "p90": 4.54
+     },
+     "asOf": "2026-12-15"
+    }
    },
    "group": {
     "total": 2,
@@ -4764,7 +5012,7 @@
    "close": 60.9,
    "chgPct": -3.64,
    "vol": 5291,
-   "volRatio": 1.89,
+   "volRatio": 1.88,
    "volReliable": true,
    "ret20Pct": -18.58,
    "distHi60Pct": -21.72,
@@ -4957,10 +5205,14 @@
    "eq60": 9.83,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 369,
-    "t10": 0
+    "date": "2026-12-15",
+    "f": -57,
+    "t": 0,
+    "f10": 312,
+    "t10": 0,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -0.73
    },
    "signals": {
     "S1": false,
@@ -5139,10 +5391,14 @@
    "eq60": 8.04,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": -319539,
-    "t10": 0
+    "date": "2026-12-15",
+    "f": -78333,
+    "t": 0,
+    "f10": -397872,
+    "t10": 0,
+    "tStreak": 0,
+    "fStreak": 0,
+    "fPct": -8.84
    },
    "signals": {
     "S1": false,
@@ -5197,10 +5453,14 @@
    "eq60": 1315.5,
    "zone": "折價",
    "inst": {
-    "date": null,
-    "pending": true,
-    "f10": 118,
-    "t10": 1849
+    "date": "2026-12-15",
+    "f": 384,
+    "t": -278,
+    "f10": 502,
+    "t10": 1571,
+    "tStreak": 0,
+    "fStreak": 1,
+    "fPct": 12.41
    },
    "signals": {
     "S1": false,
@@ -6838,24 +7098,24 @@
    "tag": "光通訊",
    "mkt": "US",
    "status": "ok",
-   "asOf": "2026-12-11",
+   "asOf": "2026-12-15",
    "barSrc": "yahoo",
-   "close": 12.72,
-   "chgPct": -1.7,
-   "vol": 6414,
-   "volRatio": 0.75,
+   "close": 11.88,
+   "chgPct": -1.82,
+   "vol": 745,
+   "volRatio": 0.09,
    "volReliable": true,
-   "ret20Pct": -11.05,
-   "distHi60Pct": -65,
-   "hi20": 14.3,
+   "ret20Pct": -12.07,
+   "distHi60Pct": -67.31,
+   "hi20": 13.69,
    "hi60": 36.34,
-   "ma5": 12.7,
-   "ma20": 12.65,
-   "ma60": 21.11,
-   "aboveMa20": true,
-   "dailyVolPct": 6.7,
+   "ma5": 12.56,
+   "ma20": 12.47,
+   "ma60": 20.35,
+   "aboveMa20": false,
+   "dailyVolPct": 6.5,
    "stopTierPct": 15,
-   "low": 11.91,
+   "low": 11.76,
    "lo60": 10.84,
    "eq60": 23.59,
    "zone": "折價",
@@ -6876,13 +7136,13 @@
     "reclaimMa20": false,
     "sweepLow5": false,
     "sweepHigh5": false,
-    "rsIdx5": true
+    "rsIdx5": false
    },
    "entry": {
-    "limitLow": 12.47,
-    "limitHigh": 12.85,
-    "gapSkipAbove": 13.1,
-    "invalidBelow": 11.91
+    "limitLow": 11.64,
+    "limitHigh": 12,
+    "gapSkipAbove": 12.24,
+    "invalidBelow": 11.76
    },
    "group": {
     "total": 9,
