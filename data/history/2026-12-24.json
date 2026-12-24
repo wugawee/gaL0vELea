@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-24T17:17:22.529Z",
+ "generatedAt": "2026-12-24T18:01:15.048Z",
  "asOfTW": "2026-12-24",
  "coverage": {
   "twStocks": 65,
   "twOk": 65,
   "twOnAsOf": 65,
-  "withTodayInst": 59,
+  "withTodayInst": 50,
   "sources": {
    "twseDays": [
     "2026-12-24",
@@ -26,7 +26,7 @@
    "estBars": [
     "^TWII"
    ],
-   "reusedOfficialBars": 2756
+   "reusedOfficialBars": 2825
   }
  },
  "lists": {
@@ -207,12 +207,27 @@
    "msg": "格式不符"
   },
   {
+   "sym": "009816.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "00403A.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
    "sym": "00981A.TW",
    "stage": "inst",
    "msg": "格式不符"
   },
   {
    "sym": "00998A.TWO",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "0056.TW",
    "stage": "inst",
    "msg": "格式不符"
   },
@@ -227,7 +242,27 @@
    "msg": "格式不符"
   },
   {
+   "sym": "2330.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2303.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2454.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
    "sym": "3017.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3324.TWO",
    "stage": "inst",
    "msg": "格式不符"
   },
@@ -237,12 +272,92 @@
    "msg": "格式不符"
   },
   {
+   "sym": "3105.TWO",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6873.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3711.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
    "sym": "3680.TWO",
    "stage": "inst",
    "msg": "格式不符"
   },
   {
+   "sym": "2408.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
    "sym": "2344.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2337.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6770.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2409.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3037.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2455.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3081.TWO",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6116.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3481.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6902.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3443.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "7769.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3665.TW",
    "stage": "inst",
    "msg": "格式不符"
   },
@@ -257,12 +372,102 @@
    "msg": "格式不符"
   },
   {
+   "sym": "8227.TWO",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3653.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3231.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6274.TWO",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2383.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6213.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6214.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
    "sym": "3029.TW",
    "stage": "inst",
    "msg": "格式不符"
   },
   {
+   "sym": "3450.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3008.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6442.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2882.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "6021.TWO",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2603.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3045.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
    "sym": "2368.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "1815.TWO",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2355.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "3044.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "2345.TW",
    "stage": "inst",
    "msg": "格式不符"
   },
@@ -277,12 +482,32 @@
    "msg": "格式不符"
   },
   {
+   "sym": "7765.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "5388.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
    "sym": "5904.TWO",
    "stage": "inst",
    "msg": "格式不符"
   },
   {
+   "sym": "5314.TWO",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
    "sym": "009826.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "00696B.TWO",
    "stage": "inst",
    "msg": "格式不符"
   },
@@ -293,6 +518,11 @@
   },
   {
    "sym": "00406A.TW",
+   "stage": "inst",
+   "msg": "格式不符"
+  },
+  {
+   "sym": "8996.TW",
    "stage": "inst",
    "msg": "格式不符"
   }
@@ -401,10 +631,10 @@
     "date": "2026-12-24",
     "f": 4610,
     "t": 0,
-    "f10": 7978,
-    "t10": 1700,
+    "f10": 4610,
+    "t10": 0,
     "tStreak": 0,
-    "fStreak": 2,
+    "fStreak": 1,
     "fPct": 7.34
    },
    "signals": {
@@ -463,7 +693,7 @@
     "date": "2026-12-24",
     "f": 39515,
     "t": 0,
-    "f10": -100744,
+    "f10": 39515,
     "t10": 0,
     "tStreak": 0,
     "fStreak": 1,
@@ -645,8 +875,8 @@
     "date": "2026-12-24",
     "f": 2242,
     "t": 0,
-    "f10": -16101,
-    "t10": 5113,
+    "f10": 2242,
+    "t10": 0,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 10.42
@@ -831,8 +1061,8 @@
     "date": "2026-12-24",
     "f": 3015,
     "t": 134,
-    "f10": -12591,
-    "t10": -2094,
+    "f10": 3015,
+    "t10": 134,
     "tStreak": 1,
     "fStreak": 1,
     "fPct": 20.26
@@ -919,9 +1149,9 @@
     "date": "2026-12-24",
     "f": -13936,
     "t": 10620,
-    "f10": -93210,
-    "t10": 92724,
-    "tStreak": 5,
+    "f10": -13936,
+    "t10": 10620,
+    "tStreak": 1,
     "fStreak": 0,
     "fPct": -23.92
    },
@@ -1007,8 +1237,8 @@
     "date": "2026-12-24",
     "f": 500,
     "t": -514,
-    "f10": 5538,
-    "t10": -4553,
+    "f10": 500,
+    "t10": -514,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 9.73
@@ -1180,14 +1410,10 @@
    "eq60": 1184.5,
    "zone": "折價",
    "inst": {
-    "date": "2026-12-24",
-    "f": 84,
-    "t": 0,
-    "f10": -662,
-    "t10": 0,
-    "tStreak": 0,
-    "fStreak": 2,
-    "fPct": 1.71
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -1356,14 +1582,10 @@
    "eq60": 493.5,
    "zone": "溢價",
    "inst": {
-    "date": "2026-12-24",
-    "f": 2059,
-    "t": 50,
-    "f10": -5813,
-    "t10": 7093,
-    "tStreak": 2,
-    "fStreak": 1,
-    "fPct": 5.3
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -1447,8 +1669,8 @@
     "date": "2026-12-24",
     "f": 53,
     "t": 0,
-    "f10": -228,
-    "t10": -7,
+    "f10": 53,
+    "t10": 0,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 19.89
@@ -1535,10 +1757,10 @@
     "date": "2026-12-24",
     "f": 3466,
     "t": -2595,
-    "f10": 16284,
-    "t10": -21106,
+    "f10": 3466,
+    "t10": -2595,
     "tStreak": 0,
-    "fStreak": 5,
+    "fStreak": 1,
     "fPct": 23.77
    },
    "signals": {
@@ -1707,9 +1929,9 @@
     "date": "2026-12-24",
     "f": -9941,
     "t": 4439,
-    "f10": -62060,
-    "t10": 39668,
-    "tStreak": 7,
+    "f10": -9941,
+    "t10": 4439,
+    "tStreak": 1,
     "fStreak": 0,
     "fPct": -20.31
    },
@@ -1883,8 +2105,8 @@
     "date": "2026-12-24",
     "f": -726,
     "t": 0,
-    "f10": -9168,
-    "t10": 1318,
+    "f10": -726,
+    "t10": 0,
     "tStreak": 0,
     "fStreak": 0,
     "fPct": -3.71
@@ -1971,8 +2193,8 @@
     "date": "2026-12-24",
     "f": -8633,
     "t": -165,
-    "f10": 1241,
-    "t10": -1304,
+    "f10": -8633,
+    "t10": -165,
     "tStreak": 0,
     "fStreak": 0,
     "fPct": -19.51
@@ -2059,8 +2281,8 @@
     "date": "2026-12-24",
     "f": 920,
     "t": 0,
-    "f10": 12242,
-    "t10": -411,
+    "f10": 920,
+    "t10": 0,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 1.15
@@ -2147,10 +2369,10 @@
     "date": "2026-12-24",
     "f": 1719,
     "t": -1087,
-    "f10": 2874,
-    "t10": -7376,
+    "f10": 1719,
+    "t10": -1087,
     "tStreak": 0,
-    "fStreak": 2,
+    "fStreak": 1,
     "fPct": 5.42
    },
    "signals": {
@@ -2235,8 +2457,8 @@
     "date": "2026-12-24",
     "f": 478,
     "t": -834,
-    "f10": -829,
-    "t10": -4645,
+    "f10": 478,
+    "t10": -834,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 6.08
@@ -2320,14 +2542,10 @@
    "eq60": 2220,
    "zone": "折價",
    "inst": {
-    "date": "2026-12-24",
-    "f": 293,
-    "t": -888,
-    "f10": -102,
-    "t10": -3006,
-    "tStreak": 0,
-    "fStreak": 1,
-    "fPct": 5.65
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -2411,8 +2629,8 @@
     "date": "2026-12-24",
     "f": -2719,
     "t": 0,
-    "f10": -9471,
-    "t10": 18,
+    "f10": -2719,
+    "t10": 0,
     "tStreak": 0,
     "fStreak": 0,
     "fPct": -20.76
@@ -2499,8 +2717,8 @@
     "date": "2026-12-24",
     "f": 2266,
     "t": 0,
-    "f10": 21047,
-    "t10": -145,
+    "f10": 2266,
+    "t10": 0,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 3.73
@@ -2587,7 +2805,7 @@
     "date": "2026-12-24",
     "f": -51,
     "t": 0,
-    "f10": -202,
+    "f10": -51,
     "t10": 0,
     "tStreak": 0,
     "fStreak": 0,
@@ -2675,10 +2893,10 @@
     "date": "2026-12-24",
     "f": 39,
     "t": 43,
-    "f10": 738,
-    "t10": 645,
+    "f10": 39,
+    "t10": 43,
     "tStreak": 1,
-    "fStreak": 4,
+    "fStreak": 1,
     "fPct": 2.25
    },
    "signals": {
@@ -2763,8 +2981,8 @@
     "date": "2026-12-24",
     "f": 19,
     "t": -66,
-    "f10": -386,
-    "t10": -274,
+    "f10": 19,
+    "t10": -66,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 3.39
@@ -2851,10 +3069,10 @@
     "date": "2026-12-24",
     "f": 984,
     "t": -795,
-    "f10": 6631,
-    "t10": -4382,
+    "f10": 984,
+    "t10": -795,
     "tStreak": 0,
-    "fStreak": 5,
+    "fStreak": 1,
     "fPct": 34.36
    },
    "signals": {
@@ -3112,14 +3330,10 @@
    "eq60": 266.25,
    "zone": "折價",
    "inst": {
-    "date": "2026-12-24",
-    "f": -113,
-    "t": 0,
-    "f10": 347,
-    "t10": 35,
-    "tStreak": 0,
-    "fStreak": 0,
-    "fPct": -15.23
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -3203,10 +3417,10 @@
     "date": "2026-12-24",
     "f": 22,
     "t": -6,
-    "f10": -1359,
-    "t10": 1939,
+    "f10": 22,
+    "t10": -6,
     "tStreak": 0,
-    "fStreak": 3,
+    "fStreak": 1,
     "fPct": 2.54
    },
    "signals": {
@@ -3291,8 +3505,8 @@
     "date": "2026-12-24",
     "f": -1617,
     "t": 3615,
-    "f10": 5564,
-    "t10": 2442,
+    "f10": -1617,
+    "t10": 3615,
     "tStreak": 1,
     "fStreak": 0,
     "fPct": -10.02
@@ -3376,14 +3590,10 @@
    "eq60": 1160,
    "zone": "折價",
    "inst": {
-    "date": "2026-12-24",
-    "f": -235,
-    "t": -592,
-    "f10": 1942,
-    "t10": -2014,
-    "tStreak": 0,
-    "fStreak": 0,
-    "fPct": -2.01
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -3467,10 +3677,10 @@
     "date": "2026-12-24",
     "f": 108,
     "t": -120,
-    "f10": 1189,
-    "t10": -1424,
+    "f10": 108,
+    "t10": -120,
     "tStreak": 0,
-    "fStreak": 3,
+    "fStreak": 1,
     "fPct": 3.21
    },
    "signals": {
@@ -3555,9 +3765,9 @@
     "date": "2026-12-24",
     "f": -2146,
     "t": 147,
-    "f10": -12419,
-    "t10": 9381,
-    "tStreak": 5,
+    "f10": -2146,
+    "t10": 147,
+    "tStreak": 1,
     "fStreak": 0,
     "fPct": -11.3
    },
@@ -3643,9 +3853,9 @@
     "date": "2026-12-24",
     "f": -656,
     "t": 545,
-    "f10": -838,
-    "t10": 1329,
-    "tStreak": 3,
+    "f10": -656,
+    "t10": 545,
+    "tStreak": 1,
     "fStreak": 0,
     "fPct": -8.22
    },
@@ -3819,8 +4029,8 @@
     "date": "2026-12-24",
     "f": 14,
     "t": 0,
-    "f10": -1221,
-    "t10": -274,
+    "f10": 14,
+    "t10": 0,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 0.41
@@ -3907,8 +4117,8 @@
     "date": "2026-12-24",
     "f": 286,
     "t": -241,
-    "f10": 624,
-    "t10": -394,
+    "f10": 286,
+    "t10": -241,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 22.08
@@ -3995,8 +4205,8 @@
     "date": "2026-12-24",
     "f": 125,
     "t": -82,
-    "f10": 491,
-    "t10": -746,
+    "f10": 125,
+    "t10": -82,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 8.53
@@ -4083,9 +4293,9 @@
     "date": "2026-12-24",
     "f": -6710,
     "t": 8025,
-    "f10": -47833,
-    "t10": 47723,
-    "tStreak": 6,
+    "f10": -6710,
+    "t10": 8025,
+    "tStreak": 1,
     "fStreak": 0,
     "fPct": -39.72
    },
@@ -4168,14 +4378,10 @@
    "eq60": 48,
    "zone": "折價",
    "inst": {
-    "date": "2026-12-24",
-    "f": -2,
-    "t": 0,
-    "f10": -288,
-    "t10": 0,
-    "tStreak": 0,
-    "fStreak": 0,
-    "fPct": -9.44
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -4259,9 +4465,9 @@
     "date": "2026-12-24",
     "f": -1363,
     "t": 926,
-    "f10": -16274,
-    "t10": 12566,
-    "tStreak": 3,
+    "f10": -1363,
+    "t10": 926,
+    "tStreak": 1,
     "fStreak": 0,
     "fPct": -28
    },
@@ -4347,10 +4553,10 @@
     "date": "2026-12-24",
     "f": 5100,
     "t": -2994,
-    "f10": 43064,
-    "t10": -22144,
+    "f10": 5100,
+    "t10": -2994,
     "tStreak": 0,
-    "fStreak": 8,
+    "fStreak": 1,
     "fPct": 69.54
    },
    "signals": {
@@ -4520,14 +4726,10 @@
    "eq60": 122.45,
    "zone": "折價",
    "inst": {
-    "date": "2026-12-24",
-    "f": 6188,
-    "t": -12429,
-    "f10": -5152,
-    "t10": -15891,
-    "tStreak": 0,
-    "fStreak": 2,
-    "fPct": 11.28
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -4611,8 +4813,8 @@
     "date": "2026-12-24",
     "f": -3158,
     "t": 0,
-    "f10": -11487,
-    "t10": 603,
+    "f10": -3158,
+    "t10": 0,
     "tStreak": 0,
     "fStreak": 0,
     "fPct": -13.06
@@ -4699,8 +4901,8 @@
     "date": "2026-12-24",
     "f": 202,
     "t": -221,
-    "f10": 1695,
-    "t10": -15,
+    "f10": 202,
+    "t10": -221,
     "tStreak": 0,
     "fStreak": 1,
     "fPct": 11.48
@@ -4787,10 +4989,10 @@
     "date": "2026-12-24",
     "f": 517,
     "t": 104,
-    "f10": 936,
-    "t10": -131,
+    "f10": 517,
+    "t10": 104,
     "tStreak": 1,
-    "fStreak": 5,
+    "fStreak": 1,
     "fPct": 10.97
    },
    "signals": {
@@ -5043,7 +5245,7 @@
     "date": "2026-12-24",
     "f": 68,
     "t": 0,
-    "f10": 214,
+    "f10": 68,
     "t10": 0,
     "tStreak": 0,
     "fStreak": 1,
@@ -5114,10 +5316,10 @@
     "date": "2026-12-24",
     "f": 3041,
     "t": 230,
-    "f10": 38990,
-    "t10": 1387,
-    "tStreak": 2,
-    "fStreak": 7,
+    "f10": 3041,
+    "t10": 230,
+    "tStreak": 1,
+    "fStreak": 1,
     "fPct": 3.92
    },
    "signals": {
@@ -5266,14 +5468,10 @@
    "eq60": 25.15,
    "zone": "折價",
    "inst": {
-    "date": "2026-12-24",
-    "f": -24,
-    "t": 0,
-    "f10": -5612,
-    "t10": 0,
-    "tStreak": 0,
-    "fStreak": 0,
-    "fPct": -0.27
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -5416,14 +5614,10 @@
    "eq60": 27.95,
    "zone": "溢價",
    "inst": {
-    "date": "2026-12-24",
-    "f": 141,
-    "t": 0,
-    "f10": 1536,
-    "t10": 0,
-    "tStreak": 0,
-    "fStreak": 3,
-    "fPct": 16.84
+    "date": null,
+    "pending": true,
+    "f10": 0,
+    "t10": 0
    },
    "signals": {
     "S1": false,
@@ -5601,8 +5795,8 @@
     "date": "2026-12-24",
     "f": -564,
     "t": -48,
-    "f10": -940,
-    "t10": 328,
+    "f10": -564,
+    "t10": -48,
     "tStreak": 0,
     "fStreak": 0,
     "fPct": -16.75
@@ -5665,8 +5859,8 @@
    "status": "ok",
    "index": true,
    "asOf": "2026-12-24",
-   "close": 9824.48,
-   "chgPct": -0.07
+   "close": 9746.36,
+   "chgPct": -0.86
   },
   {
    "sym": "^IXIC",
@@ -5675,8 +5869,8 @@
    "status": "ok",
    "index": true,
    "asOf": "2026-12-24",
-   "close": 25214.09,
-   "chgPct": 0.74
+   "close": 25190.58,
+   "chgPct": 0.65
   },
   {
    "sym": "^GSPC",
@@ -5685,8 +5879,8 @@
    "status": "ok",
    "index": true,
    "asOf": "2026-12-24",
-   "close": 7430.73,
-   "chgPct": 0.71
+   "close": 7432.9,
+   "chgPct": 0.74
   },
   {
    "sym": "^DJI",
@@ -5695,8 +5889,8 @@
    "status": "ok",
    "index": true,
    "asOf": "2026-12-24",
-   "close": 50509.4,
-   "chgPct": 0.8
+   "close": 50536.18,
+   "chgPct": 0.86
   },
   {
    "sym": "VOO",
@@ -5706,18 +5900,18 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 680.27,
-   "chgPct": 0.72,
-   "vol": 3158,
-   "volRatio": 0.25,
+   "close": 680.52,
+   "chgPct": 0.76,
+   "vol": 3982,
+   "volRatio": 0.32,
    "volReliable": true,
-   "ret20Pct": 3.25,
-   "distHi60Pct": -5.32,
+   "ret20Pct": 3.29,
+   "distHi60Pct": -5.28,
    "hi20": 679.48,
    "hi60": 718.47,
-   "ma5": 673.76,
-   "ma20": 664.18,
-   "ma60": 684.47,
+   "ma5": 673.81,
+   "ma20": 664.19,
+   "ma60": 684.48,
    "aboveMa20": true,
    "dailyVolPct": 1.4,
    "stopTierPct": 10,
@@ -5745,9 +5939,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 666.66,
-    "limitHigh": 687.07,
-    "gapSkipAbove": 700.67,
+    "limitLow": 666.91,
+    "limitHigh": 687.33,
+    "gapSkipAbove": 700.94,
     "invalidBelow": 677.02
    },
    "group": {
@@ -5763,22 +5957,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 350.04,
-   "chgPct": 0.06,
-   "vol": 2623,
-   "volRatio": 0.19,
+   "close": 348.22,
+   "chgPct": -0.47,
+   "vol": 3626,
+   "volRatio": 0.26,
    "volReliable": true,
-   "ret20Pct": 2.25,
-   "distHi60Pct": -28.19,
+   "ret20Pct": 1.72,
+   "distHi60Pct": -28.57,
    "hi20": 378.32,
    "hi60": 487.47,
-   "ma5": 352.02,
-   "ma20": 348.42,
-   "ma60": 390.09,
-   "aboveMa20": true,
+   "ma5": 351.65,
+   "ma20": 348.33,
+   "ma60": 390.05,
+   "aboveMa20": false,
    "dailyVolPct": 3.94,
    "stopTierPct": 15,
-   "low": 349.64,
+   "low": 346.88,
    "lo60": 317.3,
    "eq60": 402.38,
    "zone": "折價",
@@ -5802,10 +5996,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 343.04,
-    "limitHigh": 353.54,
-    "gapSkipAbove": 360.54,
-    "invalidBelow": 349.64
+    "limitLow": 341.26,
+    "limitHigh": 351.7,
+    "gapSkipAbove": 358.67,
+    "invalidBelow": 346.88
    },
    "group": {
     "total": 4,
@@ -5820,17 +6014,17 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 292.61,
-   "chgPct": 1.1,
-   "vol": 8248,
-   "volRatio": 0.23,
+   "close": 292.91,
+   "chgPct": 1.21,
+   "vol": 10909,
+   "volRatio": 0.31,
    "volReliable": true,
-   "ret20Pct": 7.14,
-   "distHi60Pct": -18.58,
+   "ret20Pct": 7.25,
+   "distHi60Pct": -18.5,
    "hi20": 299.98,
    "hi60": 359.4,
-   "ma5": 288.92,
-   "ma20": 282.71,
+   "ma5": 288.98,
+   "ma20": 282.72,
    "ma60": 301.86,
    "aboveMa20": true,
    "dailyVolPct": 2.77,
@@ -5859,9 +6053,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 286.76,
-    "limitHigh": 295.54,
-    "gapSkipAbove": 301.39,
+    "limitLow": 287.05,
+    "limitHigh": 295.84,
+    "gapSkipAbove": 301.7,
     "invalidBelow": 290.9
    },
    "group": {
@@ -5877,17 +6071,17 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 736.58,
-   "chgPct": 0.87,
-   "vol": 3603,
-   "volRatio": 0.24,
+   "close": 736.89,
+   "chgPct": 0.91,
+   "vol": 4444,
+   "volRatio": 0.3,
    "volReliable": true,
-   "ret20Pct": 20.77,
-   "distHi60Pct": -4.5,
+   "ret20Pct": 20.82,
+   "distHi60Pct": -4.46,
    "hi20": 732.04,
    "hi60": 771.27,
-   "ma5": 726.76,
-   "ma20": 672.07,
+   "ma5": 726.82,
+   "ma20": 672.08,
    "ma60": 663.06,
    "aboveMa20": true,
    "dailyVolPct": 2.67,
@@ -5916,9 +6110,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 721.85,
-    "limitHigh": 743.95,
-    "gapSkipAbove": 758.68,
+    "limitLow": 722.15,
+    "limitHigh": 744.26,
+    "gapSkipAbove": 759,
     "invalidBelow": 729.51
    },
    "group": {
@@ -5934,18 +6128,18 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 142.42,
-   "chgPct": 1.14,
-   "vol": 86001,
-   "volRatio": 0.31,
+   "close": 141.83,
+   "chgPct": 0.72,
+   "vol": 109586,
+   "volRatio": 0.4,
    "volReliable": true,
-   "ret20Pct": -4.61,
-   "distHi60Pct": -41.48,
+   "ret20Pct": -5,
+   "distHi60Pct": -41.72,
    "hi20": 156.67,
    "hi60": 243.37,
-   "ma5": 140.16,
-   "ma20": 137.61,
-   "ma60": 177.96,
+   "ma5": 140.05,
+   "ma20": 137.58,
+   "ma60": 177.95,
    "aboveMa20": true,
    "dailyVolPct": 5.35,
    "stopTierPct": 15,
@@ -5973,9 +6167,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 139.57,
-    "limitHigh": 143.84,
-    "gapSkipAbove": 146.69,
+    "limitLow": 138.99,
+    "limitHigh": 143.25,
+    "gapSkipAbove": 146.08,
     "invalidBelow": 139.88
    },
    "group": {
@@ -5991,22 +6185,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 57.64,
-   "chgPct": -0.62,
-   "vol": 24003,
-   "volRatio": 0.25,
+   "close": 57.07,
+   "chgPct": -1.6,
+   "vol": 32799,
+   "volRatio": 0.34,
    "volReliable": true,
-   "ret20Pct": 5.82,
-   "distHi60Pct": -54.25,
+   "ret20Pct": 4.77,
+   "distHi60Pct": -54.71,
    "hi20": 63.06,
    "hi60": 126,
-   "ma5": 58.1,
-   "ma20": 57.18,
-   "ma60": 72.34,
-   "aboveMa20": true,
+   "ma5": 57.99,
+   "ma20": 57.15,
+   "ma60": 72.33,
+   "aboveMa20": false,
    "dailyVolPct": 6.52,
    "stopTierPct": 15,
-   "low": 57.07,
+   "low": 56.53,
    "lo60": 49.16,
    "eq60": 87.58,
    "zone": "折價",
@@ -6030,10 +6224,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 56.49,
-    "limitHigh": 58.22,
-    "gapSkipAbove": 59.37,
-    "invalidBelow": 57.07
+    "limitLow": 55.93,
+    "limitHigh": 57.64,
+    "gapSkipAbove": 58.78,
+    "invalidBelow": 56.53
    },
    "group": {
     "total": 4,
@@ -6048,20 +6242,20 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 344.88,
-   "chgPct": 0.72,
-   "vol": 5923,
-   "volRatio": 0.13,
+   "close": 345.67,
+   "chgPct": 0.95,
+   "vol": 8899,
+   "volRatio": 0.2,
    "volReliable": true,
-   "ret20Pct": -3.01,
-   "distHi60Pct": -4.42,
+   "ret20Pct": -2.79,
+   "distHi60Pct": -4.2,
    "hi20": 358.54,
    "hi60": 360.83,
-   "ma5": 341.72,
-   "ma20": 343.38,
-   "ma60": 344.22,
+   "ma5": 341.88,
+   "ma20": 343.42,
+   "ma60": 344.23,
    "aboveMa20": true,
-   "dailyVolPct": 1.36,
+   "dailyVolPct": 1.37,
    "stopTierPct": 10,
    "low": 342.6,
    "lo60": 323.2,
@@ -6087,9 +6281,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 337.98,
-    "limitHigh": 348.33,
-    "gapSkipAbove": 355.23,
+    "limitLow": 338.76,
+    "limitHigh": 349.13,
+    "gapSkipAbove": 356.04,
     "invalidBelow": 342.6
    },
    "group": {
@@ -6105,22 +6299,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 273.45,
-   "chgPct": 0.08,
-   "vol": 8083,
-   "volRatio": 0.19,
+   "close": 274.31,
+   "chgPct": 0.39,
+   "vol": 10861,
+   "volRatio": 0.26,
    "volReliable": true,
-   "ret20Pct": 11.87,
-   "distHi60Pct": -0.77,
+   "ret20Pct": 12.22,
+   "distHi60Pct": -0.46,
    "hi20": 273.24,
    "hi60": 275.58,
-   "ma5": 270.7,
-   "ma20": 259.65,
-   "ma60": 257.34,
+   "ma5": 270.88,
+   "ma20": 259.69,
+   "ma60": 257.35,
    "aboveMa20": true,
    "dailyVolPct": 2.28,
    "stopTierPct": 12,
-   "low": 273.33,
+   "low": 273.16,
    "lo60": 229.36,
    "eq60": 252.47,
    "zone": "溢價",
@@ -6140,14 +6334,14 @@
     "volSpike": false,
     "reclaimMa20": false,
     "sweepLow5": false,
-    "sweepHigh5": true,
+    "sweepHigh5": false,
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 267.98,
-    "limitHigh": 276.18,
-    "gapSkipAbove": 281.65,
-    "invalidBelow": 273.33
+    "limitLow": 268.82,
+    "limitHigh": 277.05,
+    "gapSkipAbove": 282.54,
+    "invalidBelow": 273.16
    },
    "group": {
     "total": 1,
@@ -6162,20 +6356,20 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 2.74,
-   "chgPct": 2.24,
-   "vol": 24638,
-   "volRatio": 0.35,
+   "close": 2.75,
+   "chgPct": 2.46,
+   "vol": 29362,
+   "volRatio": 0.42,
    "volReliable": true,
-   "ret20Pct": -3.52,
-   "distHi60Pct": -23.03,
+   "ret20Pct": -3.31,
+   "distHi60Pct": -22.87,
    "hi20": 2.87,
    "hi60": 3.56,
    "ma5": 2.71,
    "ma20": 2.77,
    "ma60": 2.94,
    "aboveMa20": false,
-   "dailyVolPct": 2.75,
+   "dailyVolPct": 2.76,
    "stopTierPct": 15,
    "low": 2.69,
    "lo60": 2.64,
@@ -6203,7 +6397,7 @@
    "entry": {
     "limitLow": 2.69,
     "limitHigh": 2.77,
-    "gapSkipAbove": 2.82,
+    "gapSkipAbove": 2.83,
     "invalidBelow": 2.69
    },
    "group": {
@@ -6219,22 +6413,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 394.91,
-   "chgPct": 0.22,
-   "vol": 10011,
-   "volRatio": 0.29,
+   "close": 393.52,
+   "chgPct": -0.13,
+   "vol": 12916,
+   "volRatio": 0.37,
    "volReliable": true,
-   "ret20Pct": 3.88,
-   "distHi60Pct": -8.27,
+   "ret20Pct": 3.52,
+   "distHi60Pct": -8.59,
    "hi20": 424.76,
    "hi60": 430.5,
-   "ma5": 393.19,
-   "ma20": 385.57,
-   "ma60": 381.5,
+   "ma5": 392.91,
+   "ma20": 385.5,
+   "ma60": 381.47,
    "aboveMa20": true,
    "dailyVolPct": 3.61,
    "stopTierPct": 15,
-   "low": 393.03,
+   "low": 393,
    "lo60": 338.15,
    "eq60": 384.32,
    "zone": "溢價",
@@ -6258,10 +6452,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 387.01,
-    "limitHigh": 398.85,
-    "gapSkipAbove": 406.75,
-    "invalidBelow": 393.03
+    "limitLow": 385.65,
+    "limitHigh": 397.46,
+    "gapSkipAbove": 405.33,
+    "invalidBelow": 393
    },
    "group": {
     "total": 1,
@@ -6276,22 +6470,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 155.74,
-   "chgPct": 0.53,
-   "vol": 34300,
-   "volRatio": 0.3,
+   "close": 155.15,
+   "chgPct": 0.15,
+   "vol": 42235,
+   "volRatio": 0.37,
    "volReliable": true,
-   "ret20Pct": 22.2,
-   "distHi60Pct": -11.72,
+   "ret20Pct": 21.74,
+   "distHi60Pct": -12.06,
    "hi20": 154.91,
    "hi60": 176.42,
-   "ma5": 153.35,
-   "ma20": 143.38,
-   "ma60": 144.88,
+   "ma5": 153.24,
+   "ma20": 143.35,
+   "ma60": 144.87,
    "aboveMa20": true,
    "dailyVolPct": 3.89,
    "stopTierPct": 15,
-   "low": 155.1,
+   "low": 154.9,
    "lo60": 112.93,
    "eq60": 144.67,
    "zone": "溢價",
@@ -6315,10 +6509,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 152.62,
-    "limitHigh": 157.29,
-    "gapSkipAbove": 160.41,
-    "invalidBelow": 155.1
+    "limitLow": 152.05,
+    "limitHigh": 156.7,
+    "gapSkipAbove": 159.8,
+    "invalidBelow": 154.9
    },
    "group": {
     "total": 1,
@@ -6333,17 +6527,17 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 21.73,
-   "chgPct": 1.23,
-   "vol": 2044,
-   "volRatio": 0.47,
+   "close": 21.76,
+   "chgPct": 1.4,
+   "vol": 3107,
+   "volRatio": 0.72,
    "volReliable": true,
-   "ret20Pct": 4.15,
-   "distHi60Pct": -36.66,
+   "ret20Pct": 4.31,
+   "distHi60Pct": -36.56,
    "hi20": 22.8,
    "hi60": 34.3,
-   "ma5": 21.7,
-   "ma20": 21.3,
+   "ma5": 21.71,
+   "ma20": 21.31,
    "ma60": 26.12,
    "aboveMa20": true,
    "dailyVolPct": 4.51,
@@ -6372,9 +6566,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 21.29,
-    "limitHigh": 21.94,
-    "gapSkipAbove": 22.38,
+    "limitLow": 21.32,
+    "limitHigh": 21.98,
+    "gapSkipAbove": 22.41,
     "invalidBelow": 21.38
    },
    "group": {
@@ -6390,22 +6584,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 162.51,
-   "chgPct": -1.25,
-   "vol": 4094,
-   "volRatio": 0.15,
+   "close": 160.61,
+   "chgPct": -2.41,
+   "vol": 6183,
+   "volRatio": 0.23,
    "volReliable": true,
-   "ret20Pct": 24.12,
-   "distHi60Pct": -46.06,
+   "ret20Pct": 22.67,
+   "distHi60Pct": -46.69,
    "hi20": 176.69,
    "hi60": 301.27,
-   "ma5": 167.74,
-   "ma20": 155.95,
-   "ma60": 188.4,
+   "ma5": 167.36,
+   "ma20": 155.86,
+   "ma60": 188.36,
    "aboveMa20": true,
    "dailyVolPct": 6.45,
    "stopTierPct": 15,
-   "low": 161.67,
+   "low": 159.33,
    "lo60": 117.8,
    "eq60": 209.53,
    "zone": "折價",
@@ -6429,10 +6623,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 159.26,
-    "limitHigh": 164.14,
-    "gapSkipAbove": 167.39,
-    "invalidBelow": 161.67
+    "limitLow": 157.4,
+    "limitHigh": 162.22,
+    "gapSkipAbove": 165.43,
+    "invalidBelow": 159.33
    },
    "group": {
     "total": 4,
@@ -6447,25 +6641,25 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 132.57,
-   "chgPct": 1.74,
-   "vol": 1479,
-   "volRatio": 0.14,
+   "close": 131.31,
+   "chgPct": 0.78,
+   "vol": 2233,
+   "volRatio": 0.21,
    "volReliable": true,
-   "ret20Pct": 47.82,
-   "distHi60Pct": -28.46,
+   "ret20Pct": 46.42,
+   "distHi60Pct": -29.13,
    "hi20": 142.52,
    "hi60": 185.29,
-   "ma5": 134.93,
-   "ma20": 116.38,
-   "ma60": 117.97,
+   "ma5": 134.68,
+   "ma20": 116.31,
+   "ma60": 117.95,
    "aboveMa20": true,
    "dailyVolPct": 7.64,
    "stopTierPct": 15,
    "low": 127.54,
    "lo60": 77.84,
    "eq60": 131.56,
-   "zone": "溢價",
+   "zone": "折價",
    "inst": {
     "date": null,
     "pending": true,
@@ -6486,9 +6680,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 129.91,
-    "limitHigh": 133.89,
-    "gapSkipAbove": 136.54,
+    "limitLow": 128.68,
+    "limitHigh": 132.62,
+    "gapSkipAbove": 135.25,
     "invalidBelow": 127.54
    },
    "group": {
@@ -6504,22 +6698,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 770.7,
-   "chgPct": -0.04,
-   "vol": 10938,
-   "volRatio": 0.28,
+   "close": 760.19,
+   "chgPct": -1.41,
+   "vol": 14290,
+   "volRatio": 0.36,
    "volReliable": true,
-   "ret20Pct": 28.18,
-   "distHi60Pct": -30.44,
+   "ret20Pct": 26.43,
+   "distHi60Pct": -31.39,
    "hi20": 859.81,
    "hi60": 1108,
-   "ma5": 784.4,
-   "ma20": 744.6,
-   "ma60": 818.56,
+   "ma5": 782.3,
+   "ma20": 744.08,
+   "ma60": 818.38,
    "aboveMa20": true,
    "dailyVolPct": 6.21,
    "stopTierPct": 15,
-   "low": 763.56,
+   "low": 755.28,
    "lo60": 548.13,
    "eq60": 828.07,
    "zone": "折價",
@@ -6543,10 +6737,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 755.29,
-    "limitHigh": 778.41,
-    "gapSkipAbove": 793.82,
-    "invalidBelow": 763.56
+    "limitLow": 744.99,
+    "limitHigh": 767.79,
+    "gapSkipAbove": 783,
+    "invalidBelow": 755.28
    },
    "group": {
     "total": 5,
@@ -6561,22 +6755,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 125.85,
-   "chgPct": -1.29,
-   "vol": 4344,
-   "volRatio": 0.25,
+   "close": 124.43,
+   "chgPct": -2.4,
+   "vol": 6676,
+   "volRatio": 0.38,
    "volReliable": true,
-   "ret20Pct": 13.24,
-   "distHi60Pct": -35.78,
+   "ret20Pct": 11.96,
+   "distHi60Pct": -36.51,
    "hi20": 140.42,
    "hi60": 195.97,
-   "ma5": 128.46,
-   "ma20": 128.69,
-   "ma60": 139.53,
+   "ma5": 128.18,
+   "ma20": 128.62,
+   "ma60": 139.51,
    "aboveMa20": false,
    "dailyVolPct": 6.09,
    "stopTierPct": 15,
-   "low": 125.1,
+   "low": 123.4,
    "lo60": 101.91,
    "eq60": 148.94,
    "zone": "折價",
@@ -6600,10 +6794,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 123.33,
-    "limitHigh": 127.11,
-    "gapSkipAbove": 129.63,
-    "invalidBelow": 125.1
+    "limitLow": 121.94,
+    "limitHigh": 125.67,
+    "gapSkipAbove": 128.16,
+    "invalidBelow": 123.4
    },
    "group": {
     "total": 5,
@@ -6618,22 +6812,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 31.14,
-   "chgPct": -0.99,
-   "vol": 1661,
-   "volRatio": 0.18,
+   "close": 30.9,
+   "chgPct": -1.76,
+   "vol": 3285,
+   "volRatio": 0.35,
    "volReliable": true,
-   "ret20Pct": 5.6,
-   "distHi60Pct": -35.03,
+   "ret20Pct": 4.76,
+   "distHi60Pct": -35.54,
    "hi20": 35.69,
    "hi60": 47.93,
-   "ma5": 32.1,
-   "ma20": 32.38,
+   "ma5": 32.06,
+   "ma20": 32.37,
    "ma60": 36.73,
    "aboveMa20": false,
    "dailyVolPct": 6.48,
    "stopTierPct": 15,
-   "low": 31.08,
+   "low": 30.67,
    "lo60": 26.06,
    "eq60": 36.99,
    "zone": "折價",
@@ -6657,10 +6851,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 30.52,
-    "limitHigh": 31.45,
-    "gapSkipAbove": 32.07,
-    "invalidBelow": 31.08
+    "limitLow": 30.28,
+    "limitHigh": 31.2,
+    "gapSkipAbove": 31.82,
+    "invalidBelow": 30.67
    },
    "group": {
     "total": 3,
@@ -6675,22 +6869,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 215.48,
-   "chgPct": -0.93,
-   "vol": 3018,
-   "volRatio": 0.21,
+   "close": 212.47,
+   "chgPct": -2.32,
+   "vol": 4246,
+   "volRatio": 0.3,
    "volReliable": true,
-   "ret20Pct": 40.94,
-   "distHi60Pct": -28.36,
+   "ret20Pct": 38.97,
+   "distHi60Pct": -29.37,
    "hi20": 227.22,
    "hi60": 300.8,
-   "ma5": 212.72,
-   "ma20": 200.38,
-   "ma60": 210.7,
+   "ma5": 212.12,
+   "ma20": 200.23,
+   "ma60": 210.65,
    "aboveMa20": true,
-   "dailyVolPct": 7.33,
+   "dailyVolPct": 7.34,
    "stopTierPct": 15,
-   "low": 214.91,
+   "low": 211.35,
    "lo60": 136.88,
    "eq60": 218.84,
    "zone": "折價",
@@ -6714,10 +6908,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 211.17,
-    "limitHigh": 217.63,
-    "gapSkipAbove": 221.94,
-    "invalidBelow": 214.91
+    "limitLow": 208.22,
+    "limitHigh": 214.59,
+    "gapSkipAbove": 218.84,
+    "invalidBelow": 211.35
    },
    "group": {
     "total": 3,
@@ -6732,20 +6926,20 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 682.03,
-   "chgPct": 0.7,
-   "vol": 11909,
-   "volRatio": 0.25,
+   "close": 680.75,
+   "chgPct": 0.52,
+   "vol": 16347,
+   "volRatio": 0.34,
    "volReliable": true,
-   "ret20Pct": 7.59,
-   "distHi60Pct": -10.6,
+   "ret20Pct": 7.39,
+   "distHi60Pct": -10.76,
    "hi20": 677.99,
    "hi60": 762.86,
-   "ma5": 676.87,
-   "ma20": 657.09,
-   "ma60": 685.43,
+   "ma5": 676.62,
+   "ma20": 657.02,
+   "ma60": 685.41,
    "aboveMa20": true,
-   "dailyVolPct": 2.17,
+   "dailyVolPct": 2.16,
    "stopTierPct": 12,
    "low": 678.54,
    "lo60": 606.23,
@@ -6767,13 +6961,13 @@
     "volSpike": false,
     "reclaimMa20": false,
     "sweepLow5": false,
-    "sweepHigh5": false,
+    "sweepHigh5": true,
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 668.39,
-    "limitHigh": 688.85,
-    "gapSkipAbove": 702.49,
+    "limitLow": 667.14,
+    "limitHigh": 687.56,
+    "gapSkipAbove": 701.17,
     "invalidBelow": 678.54
    },
    "group": {
@@ -6789,22 +6983,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 332.69,
-   "chgPct": 0.42,
-   "vol": 2015,
-   "volRatio": 0.22,
+   "close": 332.45,
+   "chgPct": 0.34,
+   "vol": 2867,
+   "volRatio": 0.31,
    "volReliable": true,
-   "ret20Pct": 1.6,
-   "distHi60Pct": -13.64,
+   "ret20Pct": 1.53,
+   "distHi60Pct": -13.7,
    "hi20": 352.71,
    "hi60": 385.22,
-   "ma5": 331.79,
-   "ma20": 337.63,
+   "ma5": 331.74,
+   "ma20": 337.62,
    "ma60": 356.45,
    "aboveMa20": false,
    "dailyVolPct": 1.66,
    "stopTierPct": 10,
-   "low": 332.25,
+   "low": 332.19,
    "lo60": 313.96,
    "eq60": 349.59,
    "zone": "折價",
@@ -6828,10 +7022,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 326.03,
-    "limitHigh": 336.01,
-    "gapSkipAbove": 342.67,
-    "invalidBelow": 332.25
+    "limitLow": 325.8,
+    "limitHigh": 335.77,
+    "gapSkipAbove": 342.42,
+    "invalidBelow": 332.19
    },
    "group": {
     "total": 2,
@@ -6846,22 +7040,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 68.24,
-   "chgPct": 0.43,
-   "vol": 2299,
-   "volRatio": 0.32,
+   "close": 68.17,
+   "chgPct": 0.34,
+   "vol": 2865,
+   "volRatio": 0.4,
    "volReliable": true,
-   "ret20Pct": 1.6,
-   "distHi60Pct": -13.62,
+   "ret20Pct": 1.5,
+   "distHi60Pct": -13.7,
    "hi20": 72.31,
    "hi60": 78.99,
-   "ma5": 68.05,
+   "ma5": 68.04,
    "ma20": 69.24,
    "ma60": 73.09,
    "aboveMa20": false,
    "dailyVolPct": 1.66,
    "stopTierPct": 10,
-   "low": 68.14,
+   "low": 68.12,
    "lo60": 64.39,
    "eq60": 71.69,
    "zone": "折價",
@@ -6885,10 +7079,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 66.87,
-    "limitHigh": 68.92,
-    "gapSkipAbove": 70.28,
-    "invalidBelow": 68.14
+    "limitLow": 66.81,
+    "limitHigh": 68.85,
+    "gapSkipAbove": 70.22,
+    "invalidBelow": 68.12
    },
    "group": {
     "total": 2,
@@ -6903,20 +7097,20 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 58,
-   "chgPct": 4.05,
-   "vol": 19301,
-   "volRatio": 0.36,
+   "close": 57.05,
+   "chgPct": 2.35,
+   "vol": 25336,
+   "volRatio": 0.47,
    "volReliable": true,
-   "ret20Pct": 36.25,
-   "distHi60Pct": -37.77,
+   "ret20Pct": 34.01,
+   "distHi60Pct": -38.79,
    "hi20": 55.74,
    "hi60": 93.21,
-   "ma5": 55.28,
-   "ma20": 48.77,
-   "ma60": 56.75,
+   "ma5": 55.09,
+   "ma20": 48.73,
+   "ma60": 56.74,
    "aboveMa20": true,
-   "dailyVolPct": 7.86,
+   "dailyVolPct": 7.85,
    "stopTierPct": 15,
    "low": 54.9,
    "lo60": 37.4,
@@ -6938,13 +7132,13 @@
     "volSpike": false,
     "reclaimMa20": false,
     "sweepLow5": false,
-    "sweepHigh5": false,
+    "sweepHigh5": true,
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 56.84,
-    "limitHigh": 58.58,
-    "gapSkipAbove": 59.74,
+    "limitLow": 55.91,
+    "limitHigh": 57.62,
+    "gapSkipAbove": 58.76,
     "invalidBelow": 54.9
    },
    "group": {
@@ -6960,20 +7154,20 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 158.97,
-   "chgPct": 3.96,
-   "vol": 81159,
-   "volRatio": 0.44,
+   "close": 157.08,
+   "chgPct": 2.73,
+   "vol": 98731,
+   "volRatio": 0.53,
    "volReliable": true,
-   "ret20Pct": 92.02,
-   "distHi60Pct": -1.79,
+   "ret20Pct": 89.73,
+   "distHi60Pct": -2.96,
    "hi20": 155.07,
    "hi60": 161.87,
-   "ma5": 150.66,
-   "ma20": 126.57,
+   "ma5": 150.28,
+   "ma20": 126.47,
    "ma60": null,
    "aboveMa20": true,
-   "dailyVolPct": 6.39,
+   "dailyVolPct": 6.38,
    "stopTierPct": 15,
    "low": 154.52,
    "lo60": 73.85,
@@ -6999,9 +7193,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 155.79,
-    "limitHigh": 160.56,
-    "gapSkipAbove": 163.74,
+    "limitLow": 153.94,
+    "limitHigh": 158.65,
+    "gapSkipAbove": 161.79,
     "invalidBelow": 154.52
    },
    "group": {
@@ -7017,18 +7211,18 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 426.76,
-   "chgPct": 1.03,
-   "vol": 514,
-   "volRatio": 0.22,
+   "close": 425.73,
+   "chgPct": 0.79,
+   "vol": 850,
+   "volRatio": 0.37,
    "volReliable": true,
-   "ret20Pct": 5.35,
-   "distHi60Pct": -16.73,
+   "ret20Pct": 5.1,
+   "distHi60Pct": -16.93,
    "hi20": 480.88,
    "hi60": 512.49,
-   "ma5": 444.94,
-   "ma20": 437.42,
-   "ma60": 453.03,
+   "ma5": 444.74,
+   "ma20": 437.37,
+   "ma60": 453.01,
    "aboveMa20": false,
    "dailyVolPct": 3.81,
    "stopTierPct": 15,
@@ -7056,9 +7250,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 418.22,
-    "limitHigh": 431.03,
-    "gapSkipAbove": 439.56,
+    "limitLow": 417.22,
+    "limitHigh": 429.99,
+    "gapSkipAbove": 438.5,
     "invalidBelow": 419.17
    },
    "group": {
@@ -7074,18 +7268,18 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 282.03,
-   "chgPct": 1.2,
-   "vol": 516,
-   "volRatio": 0.21,
+   "close": 279.52,
+   "chgPct": 0.3,
+   "vol": 841,
+   "volRatio": 0.34,
    "volReliable": true,
-   "ret20Pct": -4.36,
-   "distHi60Pct": -22.07,
+   "ret20Pct": -5.21,
+   "distHi60Pct": -22.77,
    "hi20": 324.33,
    "hi60": 361.91,
-   "ma5": 297.03,
-   "ma20": 302.9,
-   "ma60": 318.92,
+   "ma5": 296.53,
+   "ma20": 302.78,
+   "ma60": 318.88,
    "aboveMa20": false,
    "dailyVolPct": 3.58,
    "stopTierPct": 15,
@@ -7113,9 +7307,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 276.39,
-    "limitHigh": 284.85,
-    "gapSkipAbove": 290.49,
+    "limitLow": 273.93,
+    "limitHigh": 282.32,
+    "gapSkipAbove": 287.91,
     "invalidBelow": 278
    },
    "group": {
@@ -7131,22 +7325,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 36.66,
-   "chgPct": 0.16,
-   "vol": 2038,
-   "volRatio": 0.27,
+   "close": 35.21,
+   "chgPct": -3.8,
+   "vol": 3725,
+   "volRatio": 0.48,
    "volReliable": true,
-   "ret20Pct": 14.63,
-   "distHi60Pct": -58.51,
+   "ret20Pct": 10.1,
+   "distHi60Pct": -60.15,
    "hi20": 41.37,
    "hi60": 88.36,
-   "ma5": 37.95,
-   "ma20": 36.33,
-   "ma60": 47.81,
-   "aboveMa20": true,
-   "dailyVolPct": 9.03,
+   "ma5": 37.66,
+   "ma20": 36.26,
+   "ma60": 47.79,
+   "aboveMa20": false,
+   "dailyVolPct": 9.04,
    "stopTierPct": 15,
-   "low": 35.87,
+   "low": 35.03,
    "lo60": 27.61,
    "eq60": 57.99,
    "zone": "折價",
@@ -7170,10 +7364,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 35.93,
-    "limitHigh": 37.03,
-    "gapSkipAbove": 37.76,
-    "invalidBelow": 35.87
+    "limitLow": 34.51,
+    "limitHigh": 35.56,
+    "gapSkipAbove": 36.27,
+    "invalidBelow": 35.03
    },
    "group": {
     "total": 9,
@@ -7188,20 +7382,20 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 32.73,
-   "chgPct": 1.19,
-   "vol": 2511,
-   "volRatio": 0.26,
+   "close": 32.19,
+   "chgPct": -0.46,
+   "vol": 3416,
+   "volRatio": 0.36,
    "volReliable": true,
-   "ret20Pct": -11.6,
-   "distHi60Pct": -75.05,
+   "ret20Pct": -13.05,
+   "distHi60Pct": -75.46,
    "hi20": 43.8,
    "hi60": 131.15,
-   "ma5": 33.3,
-   "ma20": 36.58,
-   "ma60": 59.92,
+   "ma5": 33.2,
+   "ma20": 36.55,
+   "ma60": 59.91,
    "aboveMa20": false,
-   "dailyVolPct": 7.99,
+   "dailyVolPct": 7.98,
    "stopTierPct": 15,
    "low": 31.57,
    "lo60": 30.06,
@@ -7227,9 +7421,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 32.07,
-    "limitHigh": 33.05,
-    "gapSkipAbove": 33.71,
+    "limitLow": 31.55,
+    "limitHigh": 32.51,
+    "gapSkipAbove": 33.16,
     "invalidBelow": 31.57
    },
    "group": {
@@ -7245,22 +7439,22 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 639.89,
-   "chgPct": -0.64,
-   "vol": 936,
-   "volRatio": 0.24,
+   "close": 632.33,
+   "chgPct": -1.81,
+   "vol": 1331,
+   "volRatio": 0.34,
    "volReliable": true,
-   "ret20Pct": 34.27,
-   "distHi60Pct": -44.02,
+   "ret20Pct": 32.68,
+   "distHi60Pct": -44.68,
    "hi20": 699.42,
    "hi60": 1143,
-   "ma5": 659.34,
-   "ma20": 601.5,
-   "ma60": 714.15,
+   "ma5": 657.83,
+   "ma20": 601.12,
+   "ma60": 714.02,
    "aboveMa20": true,
    "dailyVolPct": 7.32,
    "stopTierPct": 15,
-   "low": 635.01,
+   "low": 628.6,
    "lo60": 430.24,
    "eq60": 786.62,
    "zone": "折價",
@@ -7284,10 +7478,10 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 627.09,
-    "limitHigh": 646.29,
-    "gapSkipAbove": 659.09,
-    "invalidBelow": 635.01
+    "limitLow": 619.68,
+    "limitHigh": 638.65,
+    "gapSkipAbove": 651.3,
+    "invalidBelow": 628.6
    },
    "group": {
     "total": 9,
@@ -7359,20 +7553,20 @@
    "status": "ok",
    "asOf": "2026-12-24",
    "barSrc": "yahoo",
-   "close": 37.34,
-   "chgPct": -8.75,
-   "vol": 203,
-   "volRatio": 0.64,
+   "close": 38.2,
+   "chgPct": -6.65,
+   "vol": 364,
+   "volRatio": 1.15,
    "volReliable": true,
-   "ret20Pct": -17.68,
-   "distHi60Pct": -37.53,
+   "ret20Pct": -15.78,
+   "distHi60Pct": -36.09,
    "hi20": 47.04,
    "hi60": 59.77,
-   "ma5": 39.83,
-   "ma20": 42.43,
-   "ma60": 45.76,
+   "ma5": 40.01,
+   "ma20": 42.47,
+   "ma60": 45.77,
    "aboveMa20": false,
-   "dailyVolPct": 4.46,
+   "dailyVolPct": 4.4,
    "stopTierPct": 15,
    "low": 35.54,
    "lo60": 35.54,
@@ -7398,9 +7592,9 @@
     "rsIdx5": false
    },
    "entry": {
-    "limitLow": 36.59,
-    "limitHigh": 37.71,
-    "gapSkipAbove": 38.46,
+    "limitLow": 37.44,
+    "limitHigh": 38.58,
+    "gapSkipAbove": 39.35,
     "invalidBelow": 35.54
    },
    "group": {
